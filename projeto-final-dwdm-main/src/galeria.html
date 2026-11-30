@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Galeria</title>
+    
+    <!-- LINK BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
+    
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/menus.css">
+    <link rel="stylesheet" href="css/galeria.css">
+
+    <!-- FONTE MENU -->
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,800;1,6..12,800&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Winky+Rough:ital@0;1&family=Zain:ital,wght@0,200;0,300;0,400;0,700;0,800;0,900;1,300;1,400&display=swap" rel="stylesheet"> -->
+
+</head>
+<body>
+
+    <!-- **************************** -->
+    <!-- ********* CABEÇALHO ******** -->
+    <!-- **************************** -->
+
+    <header>
+
+        <a href="index.html" class="logo">
+            <img src="img/logos/logo.png" alt="Imagem com a logo do site Mapa Solidário." class="logo-mapa-solidario">
+        </a>
+
+        <div class="itens">
+        
+            <nav class="menu">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="como-funciona.html">Como Funciona</a></li>
+                    <li><a href="buscar-locais.html">Mapa</a></li>
+                    <li><a href="galeria.html">Galeria</a></li>
+                    <li><a href="minhas-solicitacoes.html">Minhas Solicitações</a></li>
+                </ul>
+            </nav>
+
+            
+            <div class="entrar">
+                <a href="login-cadastro.html">Entrar</a>
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- **************************** -->
+    <!-- ********* CABEÇALHO ******** -->
+    <!-- **************************** -->
+
+
+
+
+
+    <!-- **************************** -->
+    <!-- ********* CONTEUDO ********* -->
+    <!-- **************************** -->
+
+
+
+    <main id="galeria">
+        <div class="galeria-destaque">
+
+            <img src="img/galeria/galeria-04.jpg" alt="Imagem de ONG">            
+            <h1>Galeria de Fotos</h1>
+
+        </div>
+
+        <section class="dynamic-tabs">
+
+            <ul class="nav nav-tabs filtros">
+                <li class="nav-item"><a class="nav-link active" data-bs-toggle="tab" href="#todos">Todos</a></li>
+                <li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#doacoes">Doações</a></li>
+                <li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#alimentos">Alimentos</a></li>
+                <li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#voluntarios">Voluntários</a></li>
+                <li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#sociais">Ações Sociais</a></li>
+            </ul>
+
+
+            <div class="tab-content">
+                <div id="todos" class="tab-pane fade show active">
+                        <div class="card-imagem lista-imagens">
+                            <img src="img/galeria/galeria-01.jpg" alt="Pessoas passando doações" class="imagem-galeria">
+                        </div>
+
+                        <div class="card-imagem lista-imagens">
+                            <img src="img/galeria/galeria-02.jpg" alt="Pessoas passando doações" class="imagem-galeria">
+                        </div>
+
+                        <div class="card-imagem lista-imagens">
+                            <img src="img/galeria/galeria-03.jpg" alt="Doações separadas em sacolas" class="imagem-galeria">
+                        </div>
+
+                        <div class="card-imagem lista-imagens">
+                            <img src="img/galeria/galeria-04.jpg" alt="Imagem representando solidariedade" class="imagem-galeria">
+                        </div>
+
+                        <div class="card-imagem lista-imagens">
+                            <img src="img/galeria/galeria-05.jpg" alt="Mãos agrupadas" class="imagem-galeria">
+                        </div>
+
+                        <div class="card-imagem lista-imagens">
+                            <img src="img/galeria/galeria-06.jpg" alt="Doações sendo retiradas de caminhão" class="imagem-galeria">
+                        </div>
+
+                        <div class="card-imagem lista-imagens">
+                            <img src="img/galeria/galeria-07.jpg" alt="Doações separadas em caixas" class="imagem-galeria">
+                        </div>
+
+                        <div class="card-imagem lista-imagens">
+                            <img src="img/galeria/galeria-08.jpg" alt="Alimentos sendo entregues" class="imagem-galeria">
+                        </div>
+
+                        <div class="ver-mais">
+                            <!-- USAR UM H3? -->
+                            <a href="#">Ver mais fotos</a>
+                        </div>
+
+                </div>
+
+
+
+
+                <div id="doacoes" class="tab-pane fade">
+                    <div class="card-imagem">
+                        <img src="img/galeria/galeria-01.jpg" alt="Pessoas passando doações" class="imagem-galeria">
+                    </div>
+
+                    <div class="card-imagem">
+                        <img src="img/galeria/galeria-02.jpg" alt="Pessoas passando doações" class="imagem-galeria">
+                    </div>
+                </div>
+
+                <div id="alimentos" class="tab-pane fade">
+                    <div class="card-imagem">
+                        <img src="img/galeria/galeria-03.jpg" alt="Doações separadas em sacolas" class="imagem-galeria">
+                    </div>
+
+                    <div class="card-imagem">
+                        <img src="img/galeria/galeria-08.jpg" alt="Alimentos sendo entregues" class="imagem-galeria">
+                    </div>
+                </div>
+
+                <div id="voluntarios" class="tab-pane fade">
+                    <div class="card-imagem">
+                        <img src="img/galeria/galeria-05.jpg" alt="Mãos agrupadas" class="imagem-galeria">
+                    </div>
+
+                    <div class="card-imagem">
+                        <img src="img/galeria/galeria-06.jpg" alt="Doações sendo retiradas de caminhão" class="imagem-galeria">
+                    </div>
+                </div>
+
+                <div id="sociais" class="tab-pane fade">
+                    <div class="card-imagem">
+                        <img src="img/galeria/galeria-04.jpg" alt="Imagem representando solidariedade" class="imagem-galeria">
+                    </div>
+
+                    <div class="card-imagem">
+                        <img src="img/galeria/galeria-07.jpg" alt="Doações separadas em caixas" class="imagem-galeria">
+                    </div>
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+    <!-- **************************** -->
+    <!-- ********* CONTEUDO ********* -->
+    <!-- **************************** -->
+    
+
+
+    <!-- **************************** -->
+    <!-- ********** RODAPE ********** -->
+    <!-- **************************** -->
+    
+    <footer>
+
+
+        <div class="icone-rodape">
+            <img src="img/logos/logo.png" alt="Imagem com a logo do site Mapa Solidário." class="logo-mapa-solidario">
+        </div>
+
+        <div class="links-uteis">
+            <span>Links Úteis</span>
+            <nav>
+                <ul>
+                    <li><a href="como-funciona.html">Sobre o Projeto</a></li>
+                    <li><a href="como-funciona.html#duvidas_frequentes">Dúvidas Frequentes</a></li>
+                    <li><a href="como-funciona.html">Políticas de Privacidade</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="fale-conosco">
+            <span>Fale Conosco</span>
+            <P>contato@mapasolidario.com.br</P>
+            <nav>
+                <ul class="redes-sociais">
+                    <li><a href="http://instagram.com/senacrs/" target="_blank"><img src="img/redes-sociais/instagram.svg" alt="logo instagram"></a></li>
+                    <li><a href="https://www.facebook.com/senacrsoficial" target="_blank"><img src="img/redes-sociais/facebook.svg" alt="logo facebook"></a></li>
+                    <li><a href="https://wa.me/555189142670" target="_blank"><img src="img/redes-sociais/whatsapp.svg" alt="logo whatsapp"></a></li>
+                </ul>
+            </nav>
+        </div>
+
+
+    </footer>
+
+    <!-- **************************** -->
+    <!-- ********** RODAPE ********** -->
+    <!-- **************************** -->
+    
+
+    <!-- MODAL PRAS IMAGENS DA GALERIA -->
+
+    <div id="modalGaleria" class="modal fade" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+
+                <div class="modal-body text-center">
+                    <img id="imagemModal" src="" alt="" class="img-fluid" style="margin:auto;">
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        var modal = new bootstrap.Modal(document.getElementById("modalGaleria"));
+        var imagemModal = document.getElementById("imagemModal");
+
+        document.querySelectorAll(".imagem-galeria").forEach(function (img) {
+            img.addEventListener("click", function () {
+                imagemModal.setAttribute("src", img.getAttribute("src"));
+                imagemModal.setAttribute("alt", img.getAttribute("alt"));
+                modal.show();
+            });
+        });
+
+    });
+    </script>
+    
+</body>
+</html>

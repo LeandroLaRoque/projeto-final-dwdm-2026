@@ -1,0 +1,297 @@
+#dashboard {
+    display: flex;
+    flex-direction: column;
+    font-family: "Arimo", sans-serif;
+}
+
+.menu-lateral {
+    background-color: #035034;
+    padding: 20px;
+}
+
+.menu-lateral h2 {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.menu-lateral ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    list-style: none;
+}
+
+.menu-lateral ul li a {
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.conteudo {
+    min-width: 0;
+    padding: 0 16px;
+}
+
+.conteudo h1 {
+    color: #035034;
+    margin: 25px 0;
+}
+
+.cards-topo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    row-gap: 12px;
+    margin-bottom: 20px;
+}
+
+.blocos {
+    display: flex;
+    flex-direction: column;
+}
+
+.cards-topo h3 {
+    color: #035034;
+    font-weight: bold;
+}
+
+.card-info {
+    width: 48%;
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 8px;
+}
+
+.card-info h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.card-info span {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.card h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #035034;
+}
+
+.card ul {
+    list-style: none;
+}
+
+.card ul li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.barra {
+    width: 100%;
+    height: 10px;
+    background: #ddd;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.progresso {
+    height: 100%;
+    background: #035034;
+    border-radius: 10px;
+}
+
+.progresso-roupas {
+    width: 85%;
+}
+
+.progresso-alimentos {
+    width: 60%;
+}
+
+.progresso-brinquedos {
+    width: 40%;
+}
+
+.progresso-moveis {
+    width: 20%;
+}
+
+.grafico-pizza {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.pizza {
+    width: 180px;
+    height: 180px;
+    border-radius: 90px;
+    background:
+        conic-gradient(#035034 0% 60%,
+            #4CAF50 60% 80%,
+            #8BC34A 80% 95%,
+            #C8E6C9 95% 100%);
+}
+
+.legenda-pizza {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.legenda-pizza li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.cor {
+    width: 18px;
+    height: 18px;
+    margin-right: 10px;
+    display: inline-block;
+}
+
+.pizza-roupas {
+    background: #035034;
+}
+
+.pizza-alimentos {
+    background: #4CAF50;
+}
+
+.pizza-higiene {
+    background: #8BC34A;
+}
+
+.pizza-brinquedos {
+    background: #C8E6C9;
+}
+
+.grafico-colunas {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    height: 220px;
+}
+
+.coluna {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    flex: 1;
+    height: 100%;
+}
+
+.valor {
+    width: 45px;
+    max-width: 80%;
+    background: #035034;
+    border-radius: 5px 5px 0 0;
+}
+
+.valor-abril {
+    height: 40%;
+}
+
+.valor-maio {
+    height: 65%;
+}
+
+.valor-junho {
+    height: 90%;
+}
+
+.valor-julho {
+    height: 70%;
+}
+
+.coluna p {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+@media (min-width: 600px) {
+    .cards-topo {
+        row-gap: 20px;
+    }
+
+    .card-info {
+        padding: 20px;
+    }
+
+    .card-info h3 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .card-info span {
+        font-size: 32px;
+    }
+}
+
+@media (min-width: 768px) {
+    #dashboard {
+        flex-direction: row;
+    }
+
+    .menu-lateral {
+        flex: 0 0 220px;
+    }
+
+    .menu-lateral h2 {
+        font-size: 32px;
+        margin: 10px 0 30px;
+    }
+
+    .menu-lateral ul {
+        display: block;
+    }
+
+    .menu-lateral ul li {
+        margin-bottom: 20px;
+        padding-left: 20px;
+    }
+
+    .menu-lateral ul li a {
+        font-size: 20px;
+    }
+
+    .conteudo {
+        flex: 1;
+    }
+}
+
+@media (min-width: 1000px) {
+    .blocos {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .bloco-esquerda,
+    .bloco-direita {
+        flex: 1;
+        min-width: 0;
+    }
+}
+
+@media (min-width: 1200px) {
+    .card-info {
+        width: 23%;
+    }
+}

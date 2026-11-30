@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   CABEÇALHO - MOBILE FIRST
+   No celular: logo em cima e menu embaixo,
+   centralizados. O menu quebra de linha
+   sozinho (flex-wrap) quando falta espaço.
+========================================= */
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    background-color: #fff;
+    border-bottom: 1px solid black;
+    padding: 8px 16px 16px;
+    font-family: "Arimo", sans-serif;
+}
+
+.logo {
+    display: inline-block;
+    height: 70px;
+}
+
+.logo-mapa-solidario {
+    height: 100%;
+}
+
+.itens {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 20px;
+    list-style-type: none;
+}
+
+.menu ul li a:link,
+.menu ul li a:visited {
+    color: #035034;
+    font-weight: 800;
+    font-size: 16px;
+    word-spacing: 2px;
+    text-decoration: none;
+    transition: border-bottom 0.2s;
+    border-bottom: 2px solid transparent;
+}
+
+.menu ul li a:hover {
+    border-bottom: 2px solid #035034;
+}
+
+.entrar {
+    padding: 12px 36px;
+    background-color: #035034;
+    border-radius: 26px;
+}
+
+.entrar a:link,
+.entrar a:visited {
+
+    color: #fff;
+    font-weight: 900;
+    font-size: 18px;
+    letter-spacing: 1px;
+    text-align: center;
+    text-decoration: none;
+    transition: border-bottom 0.2s;
+    border-bottom: 2px solid transparent;
+}
+
+.entrar a:hover {
+    border-bottom: 2px solid #ffffff;
+}
+
+
+/* =========================================
+   RODAPÉ - MOBILE FIRST
+   No celular: logo, links e contato um
+   embaixo do outro, centralizados.
+========================================= */
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    padding: 32px 16px;
+    background-color: #035034;
+    font-family: "Arimo", sans-serif;
+    color: #fff;
+    text-align: center;
+}
+
+span {
+    font-size: 18px;
+}
+
+.icone-rodape img {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+}
+
+.links-uteis span,
+.fale-conosco span {
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.links-uteis ul {
+    list-style-type: none;
+    margin-top: 18px;
+}
+
+.links-uteis ul li {
+    margin: 3px 0;
+}
+
+.links-uteis ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.fale-conosco p {
+    margin: 18px 0;
+    overflow-wrap: anywhere;
+}
+
+.fale-conosco ul {
+    list-style-type: none;
+}
+
+.fale-conosco ul li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.fale-conosco ul li:last-child {
+    margin-right: 0;
+}
+
+.fale-conosco ul li a img {
+    height: 30px;
+}
+
+
+/* =========================================
+   RODAPÉ EM 3 COLUNAS (a partir de 900px)
+   Só quando as três partes cabem lado a lado.
+========================================= */
+@media (min-width: 900px) {
+
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 30px 50px;
+        min-height: 200px;
+        text-align: left;
+    }
+
+    .icone-rodape img {
+        width: 250px;
+    }
+}
+
+
+/* =========================================
+   CABEÇALHO EM LINHA (a partir de 1280px)
+   Só quando o logo e todos os links do menu
+   cabem lado a lado, sem quebrar de linha.
+========================================= */
+@media (min-width: 1280px) {
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 0;
+        padding: 0 50px;
+    }
+
+    .logo {
+        flex-shrink: 0;
+        height: 100px;
+    }
+
+    .itens {
+        flex-direction: row;
+        flex-shrink: 0;
+        gap: 0;
+    }
+
+    .menu ul {
+        flex-wrap: nowrap;
+        gap: 0;
+        margin-right: 40px;
+    }
+
+    .menu ul li {
+        margin-right: 35px;
+    }
+
+    .menu ul li a:link,
+    .menu ul li a:visited {
+        font-size: 20px;
+        white-space: nowrap;
+    }
+
+    .entrar {
+        padding: 15px 40px;
+    }
+}
