@@ -3,10 +3,7 @@
     padding: 40px 0;
 }
 
-
 /* buscar-locais*/
-
-/* ----------topo de busca----------*/
 
 .topo-busca {
     display: flex;
@@ -175,6 +172,13 @@
     margin-right: 10px;
 }
 
+/* label do raio herda o estilo do titulo h3 */
+.grupo h3 label {
+    display: inline;
+    margin: 0;
+    font-size: inherit;
+}
+
 .grupo input[type="checkbox"],
 .grupo input[type="radio"] {
     display: inline-block;
@@ -275,8 +279,7 @@
     margin-top: 5px;
 }
 
-/* ---------- 480px---------- */
-@media (min-width: 480px) {
+@media only screen and (min-width: 480px) {
 
     .item {
         flex-direction: row;
@@ -295,8 +298,7 @@
     }
 }
 
-/* ---------- 600px---------- */
-@media (min-width: 600px) {
+@media only screen and (min-width: 600px) {
 
     .form-busca {
         align-items: center;
@@ -325,8 +327,7 @@
     }
 }
 
-/* ---------- 1000px---------- */
-@media (min-width: 1000px) {
+@media only screen and (min-width: 1000px) {
 
     .topo-busca {
         flex-direction: row;
@@ -373,8 +374,7 @@
     }
 }
 
-/* ---------- 1360px---------- */
-@media (min-width: 1360px) {
+@media only screen and (min-width: 1360px) {
     .corpo {
         padding: 0;
     }
@@ -421,6 +421,11 @@ input {
     width: 100%;
     padding: 5px;
     border: 1px solid gray;
+}
+
+/* bootstrap herda font-size 0 do body, entao define aqui */
+.form-group input {
+    font-size: 14px;
 }
 
 .btn-login,
@@ -481,8 +486,7 @@ input {
     height: auto;
 }
 
-/* ---------- 700px---------- */
-@media (min-width: 700px) {
+@media only screen and (min-width: 700px) {
 
     #principal.pagina-login {
         flex-direction: row;
@@ -508,8 +512,7 @@ input {
     }
 }
 
-/* ---------- 1000px---------- */
-@media (min-width: 1000px) {
+@media only screen and (min-width: 1000px) {
 
     #principal.pagina-login {
         flex-wrap: nowrap;
@@ -530,8 +533,7 @@ input {
     }
 }
 
-/* ---------- 1360px ---------- */
-@media (min-width: 1360px) {
+@media only screen and (min-width: 1360px) {
 
     #principal.pagina-login {
         padding: 40px 0;
@@ -742,8 +744,7 @@ input {
     font-weight: bold;
 }
 
-/* ---------- 700px---------- */
-@media (min-width: 700px) {
+@media only screen and (min-width: 700px) {
 
     .passos {
         flex-direction: row;
@@ -757,8 +758,7 @@ input {
     }
 }
 
-/* ---------- 900px---------- */
-@media (min-width: 900px) {
+@media only screen and (min-width: 900px) {
 
     .duas-colunas {
         flex-direction: row;
@@ -775,8 +775,7 @@ input {
     }
 }
 
-/* ---------- 1360px---------- */
-@media (min-width: 1360px) {
+@media only screen and (min-width: 1360px) {
 
     #principal.pagina-agendar {
         padding: 40px 0;

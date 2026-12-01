@@ -4,13 +4,6 @@
     letter-spacing: 1px;
 }
 
-/* =========================================
-   CABEÇALHO - MOBILE FIRST
-   No celular: logo em cima e menu embaixo,
-   centralizados. O menu quebra de linha
-   sozinho (flex-wrap) quando falta espaço.
-========================================= */
-
 header {
     display: flex;
     flex-direction: column;
@@ -84,13 +77,6 @@ header {
     border-bottom: 2px solid #ffffff;
 }
 
-
-/* =========================================
-   RODAPÉ - MOBILE FIRST
-   No celular: logo, links e contato um
-   embaixo do outro, centralizados.
-========================================= */
-
 footer {
     display: flex;
     flex-direction: column;
@@ -155,12 +141,7 @@ span {
     height: 30px;
 }
 
-
-/* =========================================
-   RODAPÉ EM 3 COLUNAS (a partir de 900px)
-   Só quando as três partes cabem lado a lado.
-========================================= */
-@media (min-width: 900px) {
+@media only screen and (min-width: 900px) {
 
     footer {
         flex-direction: row;
@@ -176,13 +157,7 @@ span {
     }
 }
 
-
-/* =========================================
-   CABEÇALHO EM LINHA (a partir de 1280px)
-   Só quando o logo e todos os links do menu
-   cabem lado a lado, sem quebrar de linha.
-========================================= */
-@media (min-width: 1280px) {
+@media only screen and (min-width: 1280px) {
 
     header {
         flex-direction: row;

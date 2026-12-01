@@ -259,7 +259,7 @@ td:last-child {
     text-align: right;
 }
 
-@media (min-width: 600px) {
+@media only screen and (min-width: 600px) {
     .dados-local h1 {
         font-size: 32px;
     }
@@ -317,7 +317,7 @@ td:last-child {
     }
 }
 
-@media (min-width: 1000px) {
+@media only screen and (min-width: 1000px) {
     #perfil {
         flex-direction: row;
         flex-wrap: wrap;
@@ -398,8 +398,8 @@ td:last-child {
     border-radius: 12px;
     text-align: center;
     transition: background-color 0.3s,
-                border-color 0.3s,
-                box-shadow 0.3s;
+        border-color 0.3s,
+        box-shadow 0.3s;
 }
 
 .produto-doacao img {
@@ -445,7 +445,7 @@ td:last-child {
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media only screen and (prefers-reduced-motion: reduce) {
     .carrossel-trilho {
         animation: none;
     }

@@ -115,9 +115,7 @@
                     <input type="password" name="cad-confirmar" id="cad-confirmar" required>
                 </div>
 
-                <!-- Botão Bootstrap 5 com data-bs-toggle -->
-                <button type="button" class="btn-cadastro arredondado" data-bs-toggle="modal"
-                    data-bs-target="#modalConfirmacao">
+                <button type="button" class="btn-cadastro arredondado">
                     Criar conta
                 </button>
 
@@ -245,6 +243,43 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js"
         integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq"
         crossorigin="anonymous"></script>
+
+    <script>
+        // valida o cadastro antes de abrir o modal
+        const formCadastro = document.querySelector('.form-cadastro');
+        const botaoCadastro = document.querySelector('.btn-cadastro');
+        const modalConfirmacao = new bootstrap.Modal(document.getElementById('modalConfirmacao'));
+
+        botaoCadastro.addEventListener('click', function () {
+            const senha = document.getElementById('cad-senha');
+            const confirmar = document.getElementById('cad-confirmar');
+
+            // as senhas precisam ser iguais
+            if (senha.value !== confirmar.value) {
+                confirmar.setCustomValidity('As senhas não conferem.');
+            } else {
+                confirmar.setCustomValidity('');
+            }
+
+            // mostra os avisos do navegador se faltar algo
+            if (!formCadastro.reportValidity()) {
+                return;
+            }
+
+            modalConfirmacao.show();
+        });
+
+        // valida o login antes de seguir o link
+        const formLogin = document.querySelector('.form-login');
+        const botaoLogin = document.querySelector('.btn-login');
+
+        botaoLogin.addEventListener('click', function (evento) {
+            // se faltar campo, bloqueia a navegacao e mostra o aviso
+            if (!formLogin.reportValidity()) {
+                evento.preventDefault();
+            }
+        });
+    </script>
 
 </body>
 

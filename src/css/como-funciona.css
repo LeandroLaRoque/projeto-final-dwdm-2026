@@ -1,192 +1,419 @@
-.section1 figure img, .section2 .passos .passo, .section3 {
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+======================================== */
+
+.section1 figure img,
+.section2 .passos .passo,
+.section3 {
     border-radius: 15px;
 }
 
-.section1::after, .section2 .passos::after, .section3 .dicas::after, .faq .duvida::after {
-    content: "";
-    display: inline-block;
-    width: 100%;
+.section1 h1 {
+    font-size: clamp(28px, 4vw, 48px);
 }
 
-/* //////////////////// */
-/* Containter Principal */
-/* //////////////////// */
+.section2 h2,
+.section3 h2,
+.faq h2 {
+    font-size: clamp(26px, 3vw, 36px);
+}
+
+/* ========================================
+   ÁREA PRINCIPAL
+======================================== */
 
 .section1 {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    gap: 32px;
     width: 90%;
-    margin: 64px auto;
-    text-align: justify;
+    margin: 32px auto;
 }
 
-.section1 div {
-    display: inline-block;
-    width: 40%;
-    vertical-align: middle; /* Alinha verticalmente pelo meio */
-}
-
-.section1 > div > h1 {
-    margin-bottom:  10px;
-}
-
-.section1 > div > p {
-    margin-top: 10px;
-    text-indent: 32px;
-}
-
-figure {
-    display: inline-block;
-    vertical-align: middle;
-}
-
-figure img {
-    max-width: 500px;
-}
-
-
-/* ******** */
-/* Section2 */
-/* ******** */
-
-.section2 {
+.section1>div {
     width: 100%;
+    min-width: 0;
 }
 
-.section2 h2 {
-    margin: 20px 0 70px 67px;
-}
-
-.section2 .passos {
-    width: 90%;
-    margin: 0 auto;
-    text-align: justify;
-}
-
-.section2 .passos .passo {
-    background-color: var(--cor-cards-superficie);
-    width: 19%;
-    height: 327px;
-    overflow: hidden;
-    display: inline-block;
-    vertical-align: top;
-    border: 1px solid var(--cor-borda);
-    margin-bottom: 70px;
-}
-
-.section2 .passos .passo .numero {
-    display: block;
-    width: 40px;
-    height: 40px;
-    line-height: 40px;
-    margin: 20px 30px;
-    color: white;
-    background-color: var(--cor-primaria);
+.section1>div>h1 {
+    margin-bottom: 16px;
     text-align: center;
-    border-radius: 50%;
 }
 
-.section2 .passos .passo h3, .section2 .passos .passo p {
+.section1>div>p {
+    margin-top: 10px;
+    font-size: 15px;
+    line-height: 1.7;
     text-align: left;
 }
 
+.section1 figure {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.section1 figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* ========================================
+   ETAPAS DE DOAÇÃO
+======================================== */
+
+.section2 {
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.section2 h2 {
+    width: 90%;
+    margin: 0 auto 32px;
+    text-align: center;
+}
+
+.section2 .passos {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.section2 .passos .passo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    min-width: 0;
+    padding: 24px;
+    background-color: var(--cor-cards-superficie);
+    border: 1px solid var(--cor-borda);
+}
+
+.section2 .passos .passo .numero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin-bottom: 16px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--cor-cards-superficie);
+    background-color: var(--cor-primaria);
+    border-radius: 50%;
+}
+
 .section2 .passos .passo h3 {
-    margin: 10px 30px;
+    margin-bottom: 12px;
     font-size: 14px;
-    font-weight: bold;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: left;
+    overflow-wrap: anywhere;
 }
 
 .section2 .passos .passo p {
-    margin: 0 30px 30px;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: left;
 }
 
-
-/* ******** */
-/* Section3 */
-/* ******** */
-
+/* ========================================
+   DICAS IMPORTANTES
+======================================== */
 
 .section3 {
     width: 90%;
-    margin: 20px auto 70px;
+    margin: 20px auto 40px;
+    padding: 24px;
     background-color: var(--cor-fundo-secundario);
 }
 
 .section3 h2 {
-    padding: 50px;
+    margin-bottom: 32px;
+    text-align: center;
 }
 
 .section3 .dicas {
-    width: 90%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    width: 100%;
     margin: 0 auto;
-    text-align: justify;
-    padding-bottom: 50px;
 }
 
 .section3 .dicas .dica {
-    display: inline-block;
-    width: 22%;
-    vertical-align: top;
-}
-
-.section3 .dicas .dica img {
-    border-radius: 50%;
-    margin: 20px 0;
-    width: 50px;
-    border: 1px solid var(--cor-primaria);
-    background-color: var(--cor-primaria-claro);
-    padding: 10px;
-}
-
-.section3 .dicas .dica h3, .section3 .dicas .dica p {
+    width: 100%;
+    min-width: 0;
     text-align: left;
 }
 
+.section3 .dicas .dica img {
+    display: block;
+    width: 50px;
+    height: 50px;
+    padding: 10px;
+    margin-bottom: 16px;
+    object-fit: contain;
+    border: 1px solid var(--cor-primaria);
+    border-radius: 50%;
+    background-color: var(--cor-primaria-claro);
+}
+
 .section3 .dicas .dica h3 {
-    margin: 10px 0;
+    margin-bottom: 10px;
     font-size: 14px;
-    font-weight: bold;
+    font-weight: 700;
+    line-height: 1.5;
 }
 
 .section3 .dicas .dica p {
-    margin-bottom: 30px;
+    font-size: 14px;
+    line-height: 1.6;
 }
 
-/* *** */
-/* FAQ */
-/* *** */
+/* ========================================
+   DÚVIDAS FREQUENTES
+======================================== */
 
 .faq {
     width: 90%;
-    margin: 0 auto;
-    position: relative;
+    margin: 0 auto 40px;
 }
 
 .faq h2 {
-    margin-bottom: 70px;
+    margin-bottom: 32px;
+    text-align: center;
 }
 
 .faq .duvida {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
     border-bottom: 2px solid var(--cor-borda);
-    margin-bottom: 30px;
-    padding-bottom: 10px;
 }
 
 .faq .duvida .text-duvida {
-    display: inline-block;
-}
-
-.faq .duvida .text-duvida, .faq .duvida button {
-    font-size: 18px;
+    min-width: 0;
+    font-size: clamp(15px, 2vw, 18px);
+    line-height: 1.5;
+    overflow-wrap: anywhere;
 }
 
 .faq .duvida button {
-    position: absolute;
-    right: 0;
-    display: inline-block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    font-size: 22px;
+    color: var(--cor-texto-principal);
     background-color: var(--cor-fundo-principal);
     border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+.faq .duvida button:hover {
+    color: var(--cor-primaria);
+    background-color: var(--cor-primaria-claro);
+}
+
+.faq .duvida button:focus-visible {
+    outline: 2px solid var(--cor-primaria);
+    outline-offset: 3px;
+}
+
+.faq .duvida .collapse,
+.faq .duvida .collapsing {
+    grid-column: 1 / -1;
+    min-width: 0;
 }
 
 .faq .duvida .resolucao-duvida {
-    text-indent: 20px;
+    padding: 12px 0 4px;
+    font-size: 14px;
+    line-height: 1.7;
     color: var(--cor-texto-secundario);
+    text-align: left;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media only screen and (min-width: 480px) {
+    .section1 {
+        margin: 40px auto;
+    }
+
+    .section2 .passos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section3 {
+        padding: 32px;
+    }
+
+    .section3 .dicas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media only screen and (min-width: 768px) {
+    .section1 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px;
+        margin: 48px auto;
+    }
+
+    .section1>div>h1 {
+        text-align: left;
+    }
+
+    .section1>div>p {
+        text-indent: 24px;
+    }
+
+    .section2 {
+        margin-bottom: 48px;
+    }
+
+    .section2 h2 {
+        margin-bottom: 40px;
+        text-align: left;
+    }
+
+    .section2 .passos {
+        gap: 20px;
+    }
+
+    .section3 {
+        padding: 40px;
+        margin-bottom: 48px;
+    }
+
+    .section3 h2 {
+        text-align: left;
+    }
+
+    .section3 .dicas {
+        gap: 32px;
+    }
+
+    .faq {
+        margin-bottom: 48px;
+    }
+
+    .faq h2 {
+        margin-bottom: 40px;
+        text-align: left;
+    }
+
+    .faq .duvida {
+        margin-bottom: 24px;
+    }
+
+    .faq .duvida .resolucao-duvida {
+        text-indent: 20px;
+    }
+}
+
+@media only screen and (min-width: 1024px) {
+    .section1 {
+        gap: 48px;
+        margin: 56px auto;
+    }
+
+    .section2 .passos {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .section3 .dicas {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 24px;
+    }
+}
+
+@media only screen and (min-width: 1280px) {
+    .section1 {
+        grid-template-columns: 40% minmax(0, 1fr);
+        gap: 64px;
+        margin: 64px auto;
+    }
+
+    .section1 figure {
+        max-width: 500px;
+    }
+
+    .section1>div>p {
+        text-indent: 32px;
+        text-align: justify;
+    }
+
+    .section2 {
+        margin-bottom: 70px;
+    }
+
+    .section2 h2 {
+        margin-bottom: 70px;
+    }
+
+    .section2 .passos {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .section2 .passos .passo {
+        min-height: 327px;
+        padding: 20px;
+    }
+
+    .section3 {
+        padding: 50px;
+        margin-bottom: 70px;
+    }
+
+    .section3 h2 {
+        margin-bottom: 40px;
+    }
+
+    .section3 .dicas {
+        gap: 32px;
+    }
+
+    .faq {
+        margin-bottom: 64px;
+    }
+
+    .faq h2 {
+        margin-bottom: 70px;
+    }
+
+    .faq .duvida {
+        margin-bottom: 30px;
+    }
+}
+
+/* ========================================
+   ACESSIBILIDADE
+======================================== */
+
+@media only screen and (prefers-reduced-motion: reduce) {
+
+    .faq .duvida button,
+    .faq .duvida .collapsing {
+        transition: none;
+    }
 }

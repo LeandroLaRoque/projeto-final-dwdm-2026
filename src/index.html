@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="PT-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <link rel="stylesheet" href="css/index.css">
     <title>Home</title>
 </head>
+
 <body>
     <!-- **************************** -->
     <!-- ********* CABEÇALHO ******** -->
@@ -20,7 +22,7 @@
         </a>
 
         <div class="itens">
-        
+
             <nav class="menu">
                 <ul>
                     <li><a href="index.html">Início</a></li>
@@ -31,7 +33,7 @@
                 </ul>
             </nav>
 
-            
+
             <div class="entrar">
                 <a href="login-cadastro.html">Entrar</a>
             </div>
@@ -52,11 +54,12 @@
                         <span class="linha">Para onde vai o seu desapego?</span>
                         <span class="linha destaque">Encontre pontos de doação perto de você.</span>
                     </h1>
-                    <form action="#" >
+                    <form action="#">
                         <!-- <label for="pesquisa">Digite sua localização: </label> -->
-                        <input type="search" name="pesquisa" id="pesquisa" placeholder="&#128204; Digite seu CEP, bairo ou cidade...">
+                        <input type="search" name="pesquisa" id="pesquisa"
+                            placeholder="&#128204; Digite seu CEP, bairo ou cidade...">
                         <input type="button" value="Usar minha localização">
-                        <input type="submit" class="enviar" value="Buscar pontos de coleta">    
+                        <input type="submit" class="enviar" value="Buscar pontos de coleta">
                     </form>
                     <div>
                         <p>Ou busque direto pelo que deseja doar:</p>
@@ -81,7 +84,8 @@
                     </div>
                 </div>
                 <figure>
-                    <img src="img/ilustracoes/caixa-doacao.png" alt="Caixa organizadora clara com um desenho de coração verde no centro, cheia de roupas dobradas para doação.">
+                    <img src="img/ilustracoes/caixa-doacao.png"
+                        alt="Caixa organizadora clara com um desenho de coração verde no centro, cheia de roupas dobradas para doação.">
                 </figure>
             </section>
         </main>
@@ -105,12 +109,46 @@
                 </div>
             </div>
         </section>
+
+        <!-- Galeria Solidária -->
+        <section class="galeria-home">
+            <div class="galeria-home-titulo">
+                <h2>Pequenos gestos, grandes transformações</h2>
+                <p>Conheça o poder da solidariedade e inspire-se a fazer a diferença.</p>
+            </div>
+
+            <div class="galeria-home-slider">
+                <button type="button" class="galeria-home-item" aria-pressed="false">
+                    <img src="img/galeria/galeria-01.jpg" alt="Pessoas entregando doações" loading="lazy">
+                </button>
+
+                <button type="button" class="galeria-home-item" aria-pressed="false">
+                    <img src="img/galeria/galeria-02.jpg" alt="Entrega solidária de doações" loading="lazy">
+                </button>
+
+                <button type="button" class="galeria-home-item" aria-pressed="false">
+                    <img src="img/galeria/galeria-03.jpg" alt="Doações separadas em sacolas" loading="lazy">
+                </button>
+
+                <button type="button" class="galeria-home-item" aria-pressed="false">
+                    <img src="img/galeria/galeria-05.jpg" alt="Mãos unidas pela solidariedade" loading="lazy">
+                </button>
+
+                <button type="button" class="galeria-home-item" aria-pressed="false">
+                    <img src="img/galeria/galeria-08.jpg" alt="Alimentos sendo entregues" loading="lazy">
+                </button>
+            </div>
+
+            <div class="galeria-home-acao">
+                <a href="galeria.html">Conheça nossa galeria</a>
+            </div>
+        </section>
     </div>
-    
+
     <!-- **************************** -->
     <!-- ********** RODAPE ********** -->
     <!-- **************************** -->
-    
+
     <footer>
 
 
@@ -134,9 +172,12 @@
             <P>contato@mapasolidario.com.br</P>
             <nav>
                 <ul class="redes-sociais">
-                    <li><a href="http://instagram.com/senacrs/" target="_blank"><img src="img/redes-sociais/instagram.svg" alt="logo instagram"></a></li>
-                    <li><a href="https://www.facebook.com/senacrsoficial" target="_blank"><img src="img/redes-sociais/facebook.svg" alt="logo facebook"></a></li>
-                    <li><a href="https://wa.me/555189142670" target="_blank"><img src="img/redes-sociais/whatsapp.svg" alt="logo whatsapp"></a></li>
+                    <li><a href="http://instagram.com/senacrs/" target="_blank"><img
+                                src="img/redes-sociais/instagram.svg" alt="logo instagram"></a></li>
+                    <li><a href="https://www.facebook.com/senacrsoficial" target="_blank"><img
+                                src="img/redes-sociais/facebook.svg" alt="logo facebook"></a></li>
+                    <li><a href="https://wa.me/555189142670" target="_blank"><img src="img/redes-sociais/whatsapp.svg"
+                                alt="logo whatsapp"></a></li>
                 </ul>
             </nav>
         </div>
@@ -147,5 +188,8 @@
     <!-- **************************** -->
     <!-- ********** RODAPE ********** -->
     <!-- **************************** -->
+
+    <script src="./js/galeria-home.js"></script>
 </body>
-</html> 
+
+</html>

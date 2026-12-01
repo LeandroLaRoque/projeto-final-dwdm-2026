@@ -1,57 +1,83 @@
-.funcionamento .passos .passo img, .busca form input, .botoes a {
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+======================================== */
+
+.funcionamento .passos .passo img,
+.busca form input,
+.botoes a {
     border-radius: 10px;
 }
 
-/* ///////////// */
-/* Primeira Área */
-/* ///////////// */
+/* ========================================
+   ÁREA PRINCIPAL
+======================================== */
 
 .main {
-    width: 90%;
-    padding: 64px 32px;
-    margin: 0 auto;
-    text-align: justify;
-}
-
-.main::after {
-    content: "";
-    display: inline-block;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    gap: 32px;
     width: 100%;
+    padding: 32px 16px;
+    margin: 0 auto;
+    box-sizing: border-box;
 }
 
 .busca {
-    display: inline-block;
-    width: 45%;
-    vertical-align: middle;
-    text-align: left;
+    width: 100%;
+    min-width: 0;
+    text-align: center;
 }
 
 .busca h1 {
-    padding-bottom: 60px;
+    padding-bottom: 28px;
+    line-height: 1.2;
 }
 
-.busca h1 > .linha {
+.busca h1>.linha {
     display: block;
-    font-size: 50px;
+    font-size: clamp(26px, 4vw, 50px);
 }
 
-.busca h1 > .destaque {
+.busca h1>.destaque {
     color: var(--cor-texto-secundario);
 }
 
+/* ========================================
+   FORMULÁRIO DE BUSCA
+======================================== */
+
 .busca form {
-    padding-bottom: 30px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding-bottom: 24px;
 }
 
-.busca form input, .botoes a {
-    padding: 10px 5px;
+.busca form input,
+.botoes a {
+    padding: 12px 10px;
     border: 3px solid var(--cor-borda);
     background-color: var(--cor-cards-superficie);
+    box-sizing: border-box;
+}
+
+.busca form input {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    font-family: inherit;
+    font-size: 14px;
 }
 
 .busca form #pesquisa {
-    width: 90%;
-    margin-bottom: 10px;
+    width: 100%;
+}
+
+.busca form input[type="button"],
+.busca form input[type="submit"] {
+    cursor: pointer;
+    white-space: normal;
 }
 
 .busca form .enviar {
@@ -61,71 +87,314 @@
     font-weight: 700;
 }
 
+/* ========================================
+   CATEGORIAS DE DOAÇÃO
+======================================== */
+
+.busca>div>p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.botoes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+}
+
 .botoes a {
-    display: inline-block;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
     text-align: center;
-    width: 20%;
-    margin: 20px 10px 0 0;
 }
 
 .botoes a img {
-    max-width: 30px;
+    width: 30px;
+    max-width: 100%;
 }
 
 .botoes a p {
+    font-size: 14px;
     font-weight: 700;
     margin-top: 10px;
+    overflow-wrap: anywhere;
 }
 
-figure {
-    display: inline-block;
-    width: 45%;
-    vertical-align: middle;
+/* ========================================
+   IMAGEM PRINCIPAL
+======================================== */
+
+.main figure {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
     text-align: center;
 }
 
-figure img {
-    max-width: 100%;
-    display: inline-block;
+.main figure img {
+    display: block;
+    width: 100%;
+    height: auto;
     border-radius: 50px;
     border-top-left-radius: 30%;
     border-bottom-right-radius: 30%;
 }
 
-/* //////////// */
-/* Segunda área */
-/* //////////// */
+/* ========================================
+   COMO FUNCIONA
+======================================== */
 
 .funcionamento {
     width: 100%;
-    margin-bottom: 64px;
+    margin-bottom: 40px;
 }
 
 .funcionamento .passos {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
     width: 90%;
     margin: 0 auto;
     text-align: center;
 }
 
-.funcionamento .passos img {
-    width: 100px;
+.funcionamento .passos h2 {
+    grid-column: 1 / -1;
+    font-size: clamp(26px, 3vw, 36px);
+    margin: 20px 0 8px;
 }
 
-.funcionamento .passos h2 {
-    margin: 20px 0 70px;
+.funcionamento .passos img {
+    width: 80px;
+    max-width: 100%;
 }
 
 .funcionamento .passos .passo {
-    width: 30%;
-    display: inline-block;
-    vertical-align: top;
+    width: 100%;
+    min-width: 0;
 }
 
 .funcionamento .passos .passo h3 {
-    margin: 20px 0;
+    font-size: clamp(22px, 2.5vw, 28px);
+    margin: 16px 0;
 }
 
 .funcionamento .passos .passo p {
-    width: 75%;
+    width: 100%;
+    max-width: 300px;
     margin: 0 auto;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* ========================================
+   GALERIA 
+======================================== */
+
+.galeria-home {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 0 64px;
+    text-align: center;
+}
+
+/* Título e descrição */
+
+.galeria-home-titulo {
+    margin-bottom: 32px;
+}
+
+.galeria-home-titulo h2 {
+    font-size: clamp(24px, 4vw, 36px);
+    color: var(--cor-primaria);
+    margin-bottom: 12px;
+}
+
+.galeria-home-titulo p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--cor-texto-secundario);
+}
+
+/* Estrutura e imagens */
+
+.galeria-home-slider {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 480px;
+    width: 100%;
+}
+
+.galeria-home-item {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    min-height: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 2px solid var(--cor-borda);
+    border-radius: 12px;
+    background: var(--cor-fundo-secundario);
+    cursor: pointer;
+    transition: flex 0.6s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.galeria-home-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(0.75);
+    transition: filter 0.5s ease,
+        transform 0.6s ease;
+}
+
+/* Imagem expandida */
+
+.galeria-home-item.ativo {
+    flex: 4;
+    border-color: var(--cor-primaria);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.galeria-home-item.ativo img {
+    filter: brightness(1);
+}
+
+.galeria-home-item:focus-visible {
+    outline: 3px solid var(--cor-primaria);
+    outline-offset: 3px;
+}
+
+/* Botão da galeria */
+
+.galeria-home-acao {
+    margin-top: 32px;
+}
+
+.galeria-home-acao a {
+    display: inline-block;
+    padding: 14px 28px;
+    background-color: var(--cor-primaria);
+    color: var(--cor-cards-superficie);
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.galeria-home-acao a:hover {
+    background-color: var(--cor-primaria-hover);
+    transform: translateY(-3px);
+}
+
+@media only screen and (min-width: 480px) {
+    .main {
+        padding: 40px 24px;
+    }
+
+    .botoes {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media only screen and (min-width: 768px) {
+    .main {
+        width: 90%;
+        padding: 48px 24px;
+        gap: 40px;
+    }
+
+    .busca form {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .busca form #pesquisa {
+        grid-column: 1 / -1;
+    }
+
+    .funcionamento {
+        margin-bottom: 64px;
+    }
+
+    .funcionamento .passos {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    .funcionamento .passos h2 {
+        margin-bottom: 30px;
+    }
+
+    .funcionamento .passos img {
+        width: 100px;
+    }
+
+    .galeria-home-slider {
+        flex-direction: row;
+        height: 380px;
+    }
+
+    .galeria-home-item.ativo img {
+        transform: scale(1.03);
+    }
+}
+
+@media only screen and (min-width: 1024px) {
+    .galeria-home-slider {
+        height: 420px;
+        gap: 12px;
+    }
+}
+
+@media only screen and (min-width: 1100px) {
+    .main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 64px 32px;
+        gap: 48px;
+    }
+
+    .busca {
+        text-align: left;
+    }
+
+    .busca h1 {
+        padding-bottom: 60px;
+    }
+
+    .busca form {
+        padding-bottom: 30px;
+    }
+
+    .funcionamento .passos h2 {
+        margin-bottom: 46px;
+    }
+
+    .funcionamento .passos .passo p {
+        width: 85%;
+    }
+}
+
+/* ========================================
+   ACESSIBILIDADE
+======================================== */
+
+@media only screen and (prefers-reduced-motion: reduce) {
+
+    .galeria-home-item,
+    .galeria-home-item img,
+    .galeria-home-acao a {
+        transition: none;
+    }
 }

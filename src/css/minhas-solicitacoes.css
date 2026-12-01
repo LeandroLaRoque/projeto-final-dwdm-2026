@@ -1,168 +1,422 @@
-#principal > div, .dynamic-tabs {
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+======================================== */
+
+#principal>div,
+.dynamic-tabs {
     width: 90%;
     margin: 0 auto;
 }
 
-/* **************** */
-/* Título Principal */
-/* **************** */
+.dynamic-tabs {
+    padding-bottom: 40px;
+}
+
+/* ========================================
+   TÍTULO PRINCIPAL
+======================================== */
 
 .comeco {
-    padding: 30px;
+    padding: 30px 0;
+    text-align: center;
 }
 
-/* ********* */
-/* Navegação */
-/* ********* */
+.comeco h1 {
+    font-size: clamp(28px, 4vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
 
-.nav-tabs, .nav-tabs .nav-link {
+.comeco p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--cor-texto-secundario);
+}
+
+/* ========================================
+   NAVEGAÇÃO E FILTROS
+======================================== */
+
+.dynamic-tabs .nav-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.dynamic-tabs .nav-tabs .nav-item {
+    min-width: 0;
+}
+
+.dynamic-tabs .nav-tabs .nav-link {
+    padding: 10px 12px;
+    font-size: 14px;
     color: var(--cor-texto-principal);
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-bottom: 2px solid transparent;
+    text-align: center;
+    transition: color 0.3s ease,
+        background-color 0.3s ease,
+        border-color 0.3s ease;
 }
 
-.nav-tabs .nav-link.active:focus, .nav-tabs .nav-link.active, .nav-tabs .nav-link.active:hover {
-    background-color: var(--cor-fundo-principal);
-    border: none;
-    border-bottom: 2px solid var(--cor-primaria);
+.dynamic-tabs .nav-tabs .nav-link:hover {
     color: var(--cor-primaria);
+    background-color: var(--cor-primaria-claro);
 }
 
-/* **** */
-/* Card */
-/* **** */
+.dynamic-tabs .nav-tabs .nav-link.active,
+.dynamic-tabs .nav-tabs .nav-link.active:focus,
+.dynamic-tabs .nav-tabs .nav-link.active:hover {
+    color: var(--cor-primaria);
+    background-color: var(--cor-fundo-principal);
+    border-color: transparent;
+    border-bottom-color: var(--cor-primaria);
+    font-weight: 700;
+}
 
-.card {
-    display: block; /* Bootstrap 5 define .card como flex coluna; aqui o layout é em bloco */
-    background-color: var(--cor-cards-superficie);
+.dynamic-tabs .nav-tabs .nav-link:focus-visible {
+    outline: 2px solid var(--cor-primaria);
+    outline-offset: 2px;
+}
+
+/* ========================================
+   ESTRUTURA DOS CARDS
+======================================== */
+
+.dynamic-tabs .card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    width: 100%;
+    min-width: 0;
+    padding: 20px;
     margin: 20px 0;
+    background-color: var(--cor-cards-superficie);
     border: 1px solid var(--cor-borda);
     border-radius: 15px;
-    text-align: justify;
+    text-align: left;
 }
 
-.card::after {
-    content: "";
-    display: inline-block;
-    width: 100%;
-}
+/* ========================================
+   INFORMAÇÕES DA SOLICITAÇÃO
+======================================== */
 
 .card .esquerda {
-    width:60%;
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    align-items: start;
+    gap: 16px;
+    width: 100%;
+    min-width: 0;
 }
 
-.card .esquerda, .card .direita {
-    display: inline-block;
-    vertical-align: middle;
+.card .esquerda>div {
+    width: 100%;
+    min-width: 0;
 }
 
-.card .esquerda img, .card .esquerda div, .tipo-solicitacao {
-    margin: 15px;
-    display: inline-block;
-    vertical-align: top;
+.card .esquerda div h2 {
+    font-size: clamp(16px, 2vw, 18px);
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 8px;
 }
+
+.card .esquerda div p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-top: 8px;
+    overflow-wrap: anywhere;
+}
+
+.card .esquerda div small {
+    display: block;
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--cor-texto-secundario);
+    margin-top: 10px;
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   STATUS DAS SOLICITAÇÕES
+======================================== */
 
 .card .esquerda .tipo-solicitacao {
-    font-size: 14px;
+    display: inline-block;
+    grid-column: 1 / -1;
+    justify-self: start;
+    width: fit-content;
+    max-width: 100%;
+    padding: 6px 14px;
+    font-size: 13px;
+    line-height: 1.4;
+    font-weight: 500;
     text-align: center;
     border: 1px solid;
     border-radius: 50px;
-    padding: 5px 10px;
-    width: 20%;
 }
 
-.agendada, .concluida {
+.tipo-solicitacao.agendada,
+.tipo-solicitacao.concluida {
     border-color: var(--cor-primaria);
     background-color: var(--cor-primaria-claro);
     color: var(--cor-primaria);
 }
 
-.analise {
+.tipo-solicitacao.analise {
     border-color: var(--cor-secundaria);
     background-color: var(--cor-secundaria-claro);
     color: var(--cor-secundaria);
 }
 
-.aguardando {
+.tipo-solicitacao.aguardando {
     border-color: var(--cor-terciaria);
     background-color: var(--cor-terciaria-claro);
     color: var(--cor-terciaria);
 }
 
+/* ========================================
+   ÍCONES DAS SOLICITAÇÕES
+======================================== */
+
 .card .esquerda img {
+    display: block;
+    width: 48px;
+    height: 48px;
+    padding: 10px;
+    object-fit: contain;
     border-radius: 50%;
-    max-width: 15%;
 }
 
 .card .esquerda .moveis {
     border: 1px solid var(--cor-secundaria-hover);
     background-color: var(--cor-secundaria-claro);
-    padding: 10px;
 }
 
 .card .esquerda .brinquedo {
     border: 1px solid #ff0000;
     background-color: #f0dede;
-    padding: 10px;
 }
 
 .card .esquerda .alimento {
     border: 1px solid var(--cor-terciaria);
     background-color: var(--cor-terciaria-claro);
-    padding: 10px;
 }
 
 .card .esquerda .roupa {
     border: 1px solid var(--cor-texto-secundario);
     background-color: var(--cor-texto-claro);
-    padding: 10px;
 }
 
-.card .esquerda div {
-    max-width: 60%;
-}
-
-.card .esquerda div p {
-    font-size: 14px;
-    margin-top: 10px;
-}
-
-.card .esquerda div h2 {
-    font-size: 16px;
-    font-weight: 700;
-}
+/* ========================================
+   AGENDAMENTO E DETALHES
+======================================== */
 
 .card .direita {
-    width: 39%;
-    border-left: 1px solid var(--cor-borda);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    min-width: 0;
+    padding-top: 16px;
+    border-top: 1px solid var(--cor-borda);
 }
 
-.card .direita .info, .card .direita a {
-    margin: 15px;
-    display: inline-block;
-    vertical-align: middle;
+.card .direita .info {
+    width: 100%;
+    min-width: 0;
 }
 
-.info {
-    width: 35%;
-}
-
-.info p {
+.card .direita .info p {
     font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 4px;
+    overflow-wrap: anywhere;
 }
 
-.info p:first-of-type {
+.card .direita .info p:first-of-type {
     color: var(--cor-texto-secundario);
+    margin-bottom: 8px;
 }
 
 .card .direita a {
-    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 16px;
     border: 1px solid var(--cor-primaria);
     border-radius: 10px;
-    padding: 10px 20px;
-    text-decoration: none;
     color: var(--cor-primaria);
+    font-size: 14px;
+    line-height: 1.4;
+    text-decoration: none;
     text-align: center;
+    transition: background-color 0.3s ease;
 }
 
 .card .direita a:hover {
     background-color: var(--cor-primaria-claro);
+}
+
+.card .direita a:focus-visible {
+    outline: 2px solid var(--cor-primaria);
+    outline-offset: 3px;
+}
+
+@media only screen and (min-width: 480px) {
+    .comeco {
+        padding: 32px 0;
+    }
+
+    .dynamic-tabs .card {
+        padding: 24px;
+    }
+
+    .card .esquerda {
+        grid-template-columns: 60px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .card .esquerda img {
+        width: 60px;
+        height: 60px;
+        padding: 12px;
+    }
+
+    .card .direita {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .card .esquerda .tipo-solicitacao {
+        font-size: 14px;
+    }
+}
+
+@media only screen and (min-width: 768px) {
+    .comeco {
+        padding: 40px 0;
+        text-align: left;
+    }
+
+    .comeco p {
+        font-size: 16px;
+    }
+
+    .dynamic-tabs {
+        padding-bottom: 48px;
+    }
+
+    .dynamic-tabs .nav-tabs {
+        justify-content: flex-start;
+        gap: 10px;
+    }
+
+    .dynamic-tabs .nav-tabs .nav-link {
+        padding: 12px 16px;
+        font-size: 15px;
+    }
+
+    .dynamic-tabs .card {
+        padding: 28px;
+        gap: 24px;
+    }
+
+    .card .esquerda {
+        grid-template-columns: 70px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .card .esquerda img {
+        width: 70px;
+        height: 70px;
+        padding: 14px;
+    }
+
+    .card .direita {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 220px);
+        padding-top: 20px;
+    }
+}
+
+@media only screen and (min-width: 1024px) {
+    .dynamic-tabs .card {
+        grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+        align-items: center;
+        padding: 24px;
+        gap: 24px;
+    }
+
+    .card .esquerda {
+        grid-template-columns: 70px minmax(0, 1fr);
+    }
+
+    .card .direita {
+        grid-template-columns: minmax(0, 1fr);
+        padding-top: 0;
+        padding-left: 24px;
+        border-top: none;
+        border-left: 1px solid var(--cor-borda);
+    }
+}
+
+@media only screen and (min-width: 1280px) {
+    .comeco {
+        padding: 40px 30px;
+    }
+
+    .dynamic-tabs {
+        padding-bottom: 64px;
+    }
+
+    .dynamic-tabs .card {
+        grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+        padding: 30px;
+        gap: 30px;
+    }
+
+    .card .esquerda {
+        grid-template-columns: minmax(110px, 130px) 80px minmax(0, 1fr);
+        align-items: start;
+        gap: 20px;
+    }
+
+    .card .esquerda .tipo-solicitacao {
+        grid-column: auto;
+        justify-self: stretch;
+        width: 100%;
+        padding: 6px 10px;
+    }
+
+    .card .esquerda img {
+        width: 80px;
+        height: 80px;
+        padding: 16px;
+    }
+
+    .card .direita {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 16px;
+        padding-left: 24px;
+    }
+}
+
+/* ========================================
+   ACESSIBILIDADE
+======================================== */
+
+@media only screen and (prefers-reduced-motion: reduce) {
+
+    .dynamic-tabs .nav-link,
+    .dynamic-tabs .tab-pane,
+    .card .direita a {
+        transition: none;
+    }
 }
