@@ -141,6 +141,46 @@ span {
     height: 30px;
 }
 
+/* ---------- MENU HAMBÚRGUER (celular e tablet) ---------- */
+
+header {
+    position: relative;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-toggle {
+    font-size: 30px;
+    padding: 4px 12px;
+    color: #035034;
+    background: none;
+    border: 2px solid #035034;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* menu escondido até clicar no botão */
+.itens {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background-color: #fff;
+    border-bottom: 1px solid black;
+}
+
+.itens.aberto {
+    display: flex;
+}
+
+.menu ul {
+    flex-direction: column;
+    align-items: center;
+}
+
 @media only screen and (min-width: 900px) {
 
     footer {
@@ -159,11 +199,25 @@ span {
 
 @media only screen and (min-width: 1280px) {
 
+    .menu-toggle {
+        display: none;
+    }
+
     header {
-        flex-direction: row;
-        justify-content: space-between;
         gap: 0;
         padding: 0 50px;
+    }
+
+    .itens {
+        display: flex;
+        position: static;
+        padding: 0;
+        border-bottom: none;
+    }
+
+    .menu ul {
+        flex-direction: row;
+        align-items: stretch;
     }
 
     .logo {
