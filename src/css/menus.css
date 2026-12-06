@@ -141,7 +141,7 @@ span {
     height: 30px;
 }
 
-/* ---------- MENU HAMBÚRGUER (celular e tablet) ---------- */
+/* Menu hambúrguer */
 
 header {
     position: relative;
@@ -160,13 +160,14 @@ header {
     cursor: pointer;
 }
 
-/* menu escondido até clicar no botão */
+/* Menu escondido até clicar no botão */
 .itens {
     display: none;
     position: absolute;
     top: 100%;
     left: 0;
     right: 0;
+    z-index: 10;
     padding: 20px;
     background-color: #fff;
     border-bottom: 1px solid black;
