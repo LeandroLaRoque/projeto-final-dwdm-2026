@@ -29,3 +29,6 @@ O projeto foi construído utilizando as bases tecnológicas de front-end abordad
 - `src/css/`: Contém os arquivos de estilização (um para cada página e arquivos globais como `reset.css` e `menus.css`).
 - `src/js/`: Contém os scripts JavaScript de interação.
 - `src/img/`: Contém os recursos visuais (logos, ícones, ilustrações e fotos).
+
+## Link do Projeto Online
+https://projeto-final-dwdm-2026.vercel.app
