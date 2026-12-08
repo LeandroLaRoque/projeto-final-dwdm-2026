@@ -106,7 +106,9 @@
                 </div>
                 <div class="form-group">
                     <label for="cad-telefone">Telefone</label>
-                    <input type="tel" name="cad-telefone" id="cad-telefone" required>
+                    <input type="tel" name="cad-telefone" id="cad-telefone" placeholder="(11) 99999-9999"
+                        pattern="^\(?\d{2}\)?\s?\d{4,5}-?\d{4}$"
+                        title="Digite o DDD e o número. Ex: (51) 99999-9999 ou 51999999999" maxlength="15" required>
                 </div>
                 <div class="form-group">
                     <label for="cad-senha">Senha</label>
